@@ -1,4 +1,4 @@
-## Deliverables:
+* ## Deliverables:
 * ### Agile Artifacts (ALL)
     * Backlog
         * Each person should fill out what they've done on our github project board
