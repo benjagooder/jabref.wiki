@@ -1,3 +1,6 @@
+## General Info:
+Copied my notes from our last class meeting.  Feel free to make whatever edits you want.
+
 ## Deliverables:
 * ### Agile Artifacts (ALL)
     * Backlog
