@@ -7,7 +7,7 @@ Welcome to the wiki for GitOffMyLawn's version of jabref!
     * Working System (Doug)
     * Unit Test (John)
     * Circle CI (Benja and Hieu): 
-        * Basic info from Jabref/jabref CI wiki page
+        * Basic info (from Jabref/jabref CI wiki page)
             * Creates binaries (using gradle and Install4J) and tries but fails to upload them to https://builds.jabref.org. These binaries are created without any checks to have them available as quickly as possible, even if the localization or some fetchers are broken. Deep link: https://circleci.com/gh/benjagooder/jabref
         * To Do:
             * static analysis output
