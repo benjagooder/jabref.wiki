@@ -1,13 +1,20 @@
 ## Deliverables:
-* ### Project Backlog (ALL)
-    * Each person should fill out what they've done on our github project board (https://github.com/benjagooder/jabref/projects/2)
+* ### Agile Artifacts (ALL)
+    * Backlog
+        * Each person should fill out what they've done on our github project board
+            * (https://github.com/benjagooder/jabref/projects/2)
 * ### Integration Test (Buddy)
+    * Follow test etiquette
+    * Should test the integration and interplay between multiple SUT's
 * ### Working System (Doug)
+    * A functional build with login’s and use cases and everything
 * ### Unit Test (John)
+    * Follow test etiquette
 * ### Circle CI (Benja and Hieu): 
     * Basic info (from Jabref/jabref CI wiki page)
         * Creates binaries (using gradle and Install4J) and tries but fails to upload them to https://builds.jabref.org. These binaries are created without any checks to have them available as quickly as possible, even if the localization or some fetchers are broken. Deep link: https://circleci.com/gh/benjagooder/jabref
     * To Do:
+        * Make sure our tests are automatically run
         * static analysis output
         * integration test
         * gradle
