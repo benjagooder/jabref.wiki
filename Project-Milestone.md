@@ -1,7 +1,7 @@
 Welcome to the wiki for GitOffMyLawn's version of jabref!
 
 # Major Deliverables:
-## Project Backlog (ALL)
+* ## Project Backlog (ALL)
         ###  Each person should fill out what they've done on our github project board (https://github.com/benjagooder/jabref/projects/2)
     ## Integration Test (Buddy)
     ##  Working System (Doug)
