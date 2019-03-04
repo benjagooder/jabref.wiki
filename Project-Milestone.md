@@ -1,4 +1,4 @@
-Copied all this stuff from my notes from last class.  Make any edits you'd like
+Copied all this stuff from my notes from last class.  Make any edits you'd like.
 
 
 ## Deliverables:
