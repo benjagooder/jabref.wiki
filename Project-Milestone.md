@@ -7,7 +7,7 @@
     * Follow test etiquette
     * Should test the integration and interplay between multiple SUT's
 * ### Working System (Doug)
-    * A functional build with login’s and use cases and everything
+    * A functional build with login’s, most sensible use cases, and whatever other crowd-pleasers
 * ### Unit Test (John)
     * Follow test etiquette
 * ### Circle CI (Benja and Hieu): 
